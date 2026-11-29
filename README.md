@@ -247,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0242-valid-anagram](https://github.com/malavya1411/DSA-Submissions/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/malavya1411/DSA-Submissions/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/malavya1411/DSA-Submissions/tree/master/0290-word-pattern) |
+| [0306-additive-number](https://github.com/malavya1411/DSA-Submissions/tree/master/0306-additive-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/malavya1411/DSA-Submissions/tree/master/0318-maximum-product-of-word-lengths) |
 | [0344-reverse-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0345-reverse-vowels-of-a-string) |
@@ -581,6 +582,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0093-restore-ip-addresses](https://github.com/malavya1411/DSA-Submissions/tree/master/0093-restore-ip-addresses) |
 | [0131-palindrome-partitioning](https://github.com/malavya1411/DSA-Submissions/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/malavya1411/DSA-Submissions/tree/master/0257-binary-tree-paths) |
+| [0306-additive-number](https://github.com/malavya1411/DSA-Submissions/tree/master/0306-additive-number) |
 ## Binary Indexed Tree
 |  |
 | ------- |
