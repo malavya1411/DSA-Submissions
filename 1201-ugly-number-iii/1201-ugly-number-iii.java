@@ -6,13 +6,11 @@ class Solution {
         while (lo < hi) {
             long m = lo + (hi - lo) / 2;
             long freq = m / a + m / b + m / c - m / ab - m / bc - m / ac + m / abc;
-            
             if (freq < n)
                 lo = m + 1;
             else
                 hi = m;
         }
-
         return (int) lo;
     }
 
