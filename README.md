@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/malavya1411/DSA-Submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/malavya1411/DSA-Submissions/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0628-maximum-product-of-three-numbers](https://github.com/malavya1411/DSA-Submissions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0648-replace-words](https://github.com/malavya1411/DSA-Submissions/tree/master/0648-replace-words) |
 | [0661-image-smoother](https://github.com/malavya1411/DSA-Submissions/tree/master/0661-image-smoother) |
 | [0724-find-pivot-index](https://github.com/malavya1411/DSA-Submissions/tree/master/0724-find-pivot-index) |
 | [0804-unique-morse-code-words](https://github.com/malavya1411/DSA-Submissions/tree/master/0804-unique-morse-code-words) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0500-keyboard-row](https://github.com/malavya1411/DSA-Submissions/tree/master/0500-keyboard-row) |
 | [0560-subarray-sum-equals-k](https://github.com/malavya1411/DSA-Submissions/tree/master/0560-subarray-sum-equals-k) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/malavya1411/DSA-Submissions/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0648-replace-words](https://github.com/malavya1411/DSA-Submissions/tree/master/0648-replace-words) |
 | [0804-unique-morse-code-words](https://github.com/malavya1411/DSA-Submissions/tree/master/0804-unique-morse-code-words) |
 | [0904-fruit-into-baskets](https://github.com/malavya1411/DSA-Submissions/tree/master/0904-fruit-into-baskets) |
 | [1357-apply-discount-every-n-orders](https://github.com/malavya1411/DSA-Submissions/tree/master/1357-apply-discount-every-n-orders) |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0541-reverse-string-ii](https://github.com/malavya1411/DSA-Submissions/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/malavya1411/DSA-Submissions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/malavya1411/DSA-Submissions/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0648-replace-words](https://github.com/malavya1411/DSA-Submissions/tree/master/0648-replace-words) |
 | [0657-robot-return-to-origin](https://github.com/malavya1411/DSA-Submissions/tree/master/0657-robot-return-to-origin) |
 | [0678-valid-parenthesis-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0678-valid-parenthesis-string) |
 | [0804-unique-morse-code-words](https://github.com/malavya1411/DSA-Submissions/tree/master/0804-unique-morse-code-words) |
@@ -346,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | ------- |
 | [0014-longest-common-prefix](https://github.com/malavya1411/DSA-Submissions/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0208-implement-trie-prefix-tree) |
+| [0648-replace-words](https://github.com/malavya1411/DSA-Submissions/tree/master/0648-replace-words) |
 ## Recursion
 |  |
 | ------- |
