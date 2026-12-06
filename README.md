@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0387-first-unique-character-in-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/malavya1411/DSA-Submissions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/malavya1411/DSA-Submissions/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0394-decode-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/malavya1411/DSA-Submissions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/malavya1411/DSA-Submissions/tree/master/0409-longest-palindrome) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/malavya1411/DSA-Submissions/tree/master/0423-reconstruct-original-digits-from-english) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0021-merge-two-sorted-lists](https://github.com/malavya1411/DSA-Submissions/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/malavya1411/DSA-Submissions/tree/master/0206-reverse-linked-list) |
 | [0241-different-ways-to-add-parentheses](https://github.com/malavya1411/DSA-Submissions/tree/master/0241-different-ways-to-add-parentheses) |
+| [0394-decode-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0394-decode-string) |
 | [0486-predict-the-winner](https://github.com/malavya1411/DSA-Submissions/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/malavya1411/DSA-Submissions/tree/master/0509-fibonacci-number) |
 ## Stack
@@ -364,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0020-valid-parentheses](https://github.com/malavya1411/DSA-Submissions/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/malavya1411/DSA-Submissions/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/malavya1411/DSA-Submissions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0394-decode-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0394-decode-string) |
 | [0678-valid-parenthesis-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/malavya1411/DSA-Submissions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/malavya1411/DSA-Submissions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
