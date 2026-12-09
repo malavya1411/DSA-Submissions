@@ -269,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0394-decode-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0394-decode-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/malavya1411/DSA-Submissions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/malavya1411/DSA-Submissions/tree/master/0409-longest-palindrome) |
+| [0415-add-strings](https://github.com/malavya1411/DSA-Submissions/tree/master/0415-add-strings) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/malavya1411/DSA-Submissions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/malavya1411/DSA-Submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0434-number-of-segments-in-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0434-number-of-segments-in-a-string) |
@@ -425,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0241-different-ways-to-add-parentheses](https://github.com/malavya1411/DSA-Submissions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0268-missing-number](https://github.com/malavya1411/DSA-Submissions/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/malavya1411/DSA-Submissions/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0415-add-strings](https://github.com/malavya1411/DSA-Submissions/tree/master/0415-add-strings) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/malavya1411/DSA-Submissions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/malavya1411/DSA-Submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/malavya1411/DSA-Submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -473,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/malavya1411/DSA-Submissions/tree/master/0067-add-binary) |
+| [0415-add-strings](https://github.com/malavya1411/DSA-Submissions/tree/master/0415-add-strings) |
 | [0657-robot-return-to-origin](https://github.com/malavya1411/DSA-Submissions/tree/master/0657-robot-return-to-origin) |
 | [1920-build-array-from-permutation](https://github.com/malavya1411/DSA-Submissions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/malavya1411/DSA-Submissions/tree/master/1929-concatenation-of-array) |
