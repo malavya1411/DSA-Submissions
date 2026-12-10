@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [2089-find-target-indices-after-sorting-array](https://github.com/malavya1411/DSA-Submissions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/malavya1411/DSA-Submissions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2256-minimum-average-difference](https://github.com/malavya1411/DSA-Submissions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/malavya1411/DSA-Submissions/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/malavya1411/DSA-Submissions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2747-count-zero-request-servers](https://github.com/malavya1411/DSA-Submissions/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/malavya1411/DSA-Submissions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/malavya1411/DSA-Submissions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/malavya1411/DSA-Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2295-replace-elements-in-an-array](https://github.com/malavya1411/DSA-Submissions/tree/master/2295-replace-elements-in-an-array) |
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/malavya1411/DSA-Submissions/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
 | [2747-count-zero-request-servers](https://github.com/malavya1411/DSA-Submissions/tree/master/2747-count-zero-request-servers) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/malavya1411/DSA-Submissions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -480,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [1920-build-array-from-permutation](https://github.com/malavya1411/DSA-Submissions/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/malavya1411/DSA-Submissions/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/malavya1411/DSA-Submissions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/malavya1411/DSA-Submissions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/3498-reverse-degree-of-a-string) |
 ## String Matching
