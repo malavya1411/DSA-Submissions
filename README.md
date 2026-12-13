@@ -303,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [1773-count-items-matching-a-rule](https://github.com/malavya1411/DSA-Submissions/tree/master/1773-count-items-matching-a-rule) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/malavya1411/DSA-Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1844-replace-all-digits-with-characters](https://github.com/malavya1411/DSA-Submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/malavya1411/DSA-Submissions/tree/master/1859-sorting-the-sentence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/malavya1411/DSA-Submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/malavya1411/DSA-Submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
