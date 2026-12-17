@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0268-missing-number](https://github.com/malavya1411/DSA-Submissions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/malavya1411/DSA-Submissions/tree/master/0283-move-zeroes) |
 | [0318-maximum-product-of-word-lengths](https://github.com/malavya1411/DSA-Submissions/tree/master/0318-maximum-product-of-word-lengths) |
+| [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/malavya1411/DSA-Submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/malavya1411/DSA-Submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/malavya1411/DSA-Submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0389-find-the-difference](https://github.com/malavya1411/DSA-Submissions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/malavya1411/DSA-Submissions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0394-decode-string) |
+| [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/malavya1411/DSA-Submissions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/malavya1411/DSA-Submissions/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/malavya1411/DSA-Submissions/tree/master/0415-add-strings) |
@@ -409,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0100-same-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0101-symmetric-tree) |
 | [0257-binary-tree-paths](https://github.com/malavya1411/DSA-Submissions/tree/master/0257-binary-tree-paths) |
+| [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
 | [0463-island-perimeter](https://github.com/malavya1411/DSA-Submissions/tree/master/0463-island-perimeter) |
 | [1254-number-of-closed-islands](https://github.com/malavya1411/DSA-Submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/malavya1411/DSA-Submissions/tree/master/1267-count-servers-that-communicate) |
@@ -520,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | ------- |
 | [0100-same-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0101-symmetric-tree) |
+| [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
 | [0463-island-perimeter](https://github.com/malavya1411/DSA-Submissions/tree/master/0463-island-perimeter) |
 | [1254-number-of-closed-islands](https://github.com/malavya1411/DSA-Submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/malavya1411/DSA-Submissions/tree/master/1267-count-servers-that-communicate) |
@@ -529,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 ## Graph Theory
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
 | [3310-remove-methods-from-project](https://github.com/malavya1411/DSA-Submissions/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/malavya1411/DSA-Submissions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Enumeration
@@ -644,12 +649,14 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 ## Union-Find
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
 | [1254-number-of-closed-islands](https://github.com/malavya1411/DSA-Submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/malavya1411/DSA-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/malavya1411/DSA-Submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Shortest Path
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/malavya1411/DSA-Submissions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Design
 |  |
@@ -690,4 +697,12 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/malavya1411/DSA-Submissions/tree/master/0451-sort-characters-by-frequency) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
