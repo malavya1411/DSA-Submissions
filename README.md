@@ -276,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0392-is-subsequence](https://github.com/malavya1411/DSA-Submissions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0394-decode-string) |
 | [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
+| [0402-remove-k-digits](https://github.com/malavya1411/DSA-Submissions/tree/master/0402-remove-k-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/malavya1411/DSA-Submissions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/malavya1411/DSA-Submissions/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/malavya1411/DSA-Submissions/tree/master/0415-add-strings) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0071-simplify-path](https://github.com/malavya1411/DSA-Submissions/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/malavya1411/DSA-Submissions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0394-decode-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/malavya1411/DSA-Submissions/tree/master/0402-remove-k-digits) |
 | [0678-valid-parenthesis-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/malavya1411/DSA-Submissions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/malavya1411/DSA-Submissions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -555,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/malavya1411/DSA-Submissions/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/malavya1411/DSA-Submissions/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/malavya1411/DSA-Submissions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -705,4 +708,8 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/malavya1411/DSA-Submissions/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
