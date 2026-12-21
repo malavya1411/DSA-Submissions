@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0409-longest-palindrome](https://github.com/malavya1411/DSA-Submissions/tree/master/0409-longest-palindrome) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/malavya1411/DSA-Submissions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/malavya1411/DSA-Submissions/tree/master/0424-longest-repeating-character-replacement) |
+| [0433-minimum-genetic-mutation](https://github.com/malavya1411/DSA-Submissions/tree/master/0433-minimum-genetic-mutation) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/malavya1411/DSA-Submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/malavya1411/DSA-Submissions/tree/master/0451-sort-characters-by-frequency) |
 | [0500-keyboard-row](https://github.com/malavya1411/DSA-Submissions/tree/master/0500-keyboard-row) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0415-add-strings](https://github.com/malavya1411/DSA-Submissions/tree/master/0415-add-strings) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/malavya1411/DSA-Submissions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0424-longest-repeating-character-replacement](https://github.com/malavya1411/DSA-Submissions/tree/master/0424-longest-repeating-character-replacement) |
+| [0433-minimum-genetic-mutation](https://github.com/malavya1411/DSA-Submissions/tree/master/0433-minimum-genetic-mutation) |
 | [0434-number-of-segments-in-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0434-number-of-segments-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/malavya1411/DSA-Submissions/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/malavya1411/DSA-Submissions/tree/master/0459-repeated-substring-pattern) |
@@ -531,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0100-same-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0101-symmetric-tree) |
 | [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
+| [0433-minimum-genetic-mutation](https://github.com/malavya1411/DSA-Submissions/tree/master/0433-minimum-genetic-mutation) |
 | [0463-island-perimeter](https://github.com/malavya1411/DSA-Submissions/tree/master/0463-island-perimeter) |
 | [1254-number-of-closed-islands](https://github.com/malavya1411/DSA-Submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/malavya1411/DSA-Submissions/tree/master/1267-count-servers-that-communicate) |
@@ -718,4 +721,8 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | ------- |
 | [0402-remove-k-digits](https://github.com/malavya1411/DSA-Submissions/tree/master/0402-remove-k-digits) |
 | [2104-sum-of-subarray-ranges](https://github.com/malavya1411/DSA-Submissions/tree/master/2104-sum-of-subarray-ranges) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0433-minimum-genetic-mutation](https://github.com/malavya1411/DSA-Submissions/tree/master/0433-minimum-genetic-mutation) |
 <!---LeetCode Topics End-->
