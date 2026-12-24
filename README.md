@@ -455,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0189-rotate-array](https://github.com/malavya1411/DSA-Submissions/tree/master/0189-rotate-array) |
 | [0241-different-ways-to-add-parentheses](https://github.com/malavya1411/DSA-Submissions/tree/master/0241-different-ways-to-add-parentheses) |
 | [0268-missing-number](https://github.com/malavya1411/DSA-Submissions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/malavya1411/DSA-Submissions/tree/master/0319-bulb-switcher) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/malavya1411/DSA-Submissions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/malavya1411/DSA-Submissions/tree/master/0415-add-strings) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/malavya1411/DSA-Submissions/tree/master/0423-reconstruct-original-digits-from-english) |
@@ -733,4 +734,8 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 |  |
 | ------- |
 | [0433-minimum-genetic-mutation](https://github.com/malavya1411/DSA-Submissions/tree/master/0433-minimum-genetic-mutation) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/malavya1411/DSA-Submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
