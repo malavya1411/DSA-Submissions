@@ -430,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0257-binary-tree-paths](https://github.com/malavya1411/DSA-Submissions/tree/master/0257-binary-tree-paths) |
 | [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
 | [0463-island-perimeter](https://github.com/malavya1411/DSA-Submissions/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/malavya1411/DSA-Submissions/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/malavya1411/DSA-Submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/malavya1411/DSA-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/malavya1411/DSA-Submissions/tree/master/1992-find-all-groups-of-farmland) |
@@ -466,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0486-predict-the-winner](https://github.com/malavya1411/DSA-Submissions/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/malavya1411/DSA-Submissions/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/malavya1411/DSA-Submissions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/malavya1411/DSA-Submissions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/malavya1411/DSA-Submissions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/malavya1411/DSA-Submissions/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/malavya1411/DSA-Submissions/tree/master/1201-ugly-number-iii) |
@@ -504,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0318-maximum-product-of-word-lengths](https://github.com/malavya1411/DSA-Submissions/tree/master/0318-maximum-product-of-word-lengths) |
 | [0389-find-the-difference](https://github.com/malavya1411/DSA-Submissions/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/malavya1411/DSA-Submissions/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0672-bulb-switcher-ii](https://github.com/malavya1411/DSA-Submissions/tree/master/0672-bulb-switcher-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/malavya1411/DSA-Submissions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Simulation
 |  |
@@ -544,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
 | [0433-minimum-genetic-mutation](https://github.com/malavya1411/DSA-Submissions/tree/master/0433-minimum-genetic-mutation) |
 | [0463-island-perimeter](https://github.com/malavya1411/DSA-Submissions/tree/master/0463-island-perimeter) |
+| [0672-bulb-switcher-ii](https://github.com/malavya1411/DSA-Submissions/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/malavya1411/DSA-Submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/malavya1411/DSA-Submissions/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/malavya1411/DSA-Submissions/tree/master/1992-find-all-groups-of-farmland) |
