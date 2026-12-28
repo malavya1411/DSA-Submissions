@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0344-reverse-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/malavya1411/DSA-Submissions/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/malavya1411/DSA-Submissions/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/malavya1411/DSA-Submissions/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/malavya1411/DSA-Submissions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0876-middle-of-the-linked-list](https://github.com/malavya1411/DSA-Submissions/tree/master/0876-middle-of-the-linked-list) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0433-minimum-genetic-mutation](https://github.com/malavya1411/DSA-Submissions/tree/master/0433-minimum-genetic-mutation) |
 | [0434-number-of-segments-in-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0434-number-of-segments-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0443-string-compression](https://github.com/malavya1411/DSA-Submissions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/malavya1411/DSA-Submissions/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/malavya1411/DSA-Submissions/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/malavya1411/DSA-Submissions/tree/master/0482-license-key-formatting) |
