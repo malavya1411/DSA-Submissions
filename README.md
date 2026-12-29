@@ -300,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0434-number-of-segments-in-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0434-number-of-segments-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/malavya1411/DSA-Submissions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/malavya1411/DSA-Submissions/tree/master/0443-string-compression) |
+| [0449-serialize-and-deserialize-bst](https://github.com/malavya1411/DSA-Submissions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0451-sort-characters-by-frequency](https://github.com/malavya1411/DSA-Submissions/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/malavya1411/DSA-Submissions/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/malavya1411/DSA-Submissions/tree/master/0482-license-key-formatting) |
@@ -425,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0101-symmetric-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0101-symmetric-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0257-binary-tree-paths](https://github.com/malavya1411/DSA-Submissions/tree/master/0257-binary-tree-paths) |
+| [0449-serialize-and-deserialize-bst](https://github.com/malavya1411/DSA-Submissions/tree/master/0449-serialize-and-deserialize-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/malavya1411/DSA-Submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Depth-First Search
 |  |
@@ -435,6 +437,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0101-symmetric-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0101-symmetric-tree) |
 | [0257-binary-tree-paths](https://github.com/malavya1411/DSA-Submissions/tree/master/0257-binary-tree-paths) |
 | [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
+| [0449-serialize-and-deserialize-bst](https://github.com/malavya1411/DSA-Submissions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0463-island-perimeter](https://github.com/malavya1411/DSA-Submissions/tree/master/0463-island-perimeter) |
 | [0672-bulb-switcher-ii](https://github.com/malavya1411/DSA-Submissions/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/malavya1411/DSA-Submissions/tree/master/1254-number-of-closed-islands) |
@@ -451,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0101-symmetric-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0101-symmetric-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0257-binary-tree-paths](https://github.com/malavya1411/DSA-Submissions/tree/master/0257-binary-tree-paths) |
+| [0449-serialize-and-deserialize-bst](https://github.com/malavya1411/DSA-Submissions/tree/master/0449-serialize-and-deserialize-bst) |
 ## Math
 |  |
 | ------- |
@@ -504,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/malavya1411/DSA-Submissions/tree/master/0449-serialize-and-deserialize-bst) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -555,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 | [0101-symmetric-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0101-symmetric-tree) |
 | [0399-evaluate-division](https://github.com/malavya1411/DSA-Submissions/tree/master/0399-evaluate-division) |
 | [0433-minimum-genetic-mutation](https://github.com/malavya1411/DSA-Submissions/tree/master/0433-minimum-genetic-mutation) |
+| [0449-serialize-and-deserialize-bst](https://github.com/malavya1411/DSA-Submissions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0463-island-perimeter](https://github.com/malavya1411/DSA-Submissions/tree/master/0463-island-perimeter) |
 | [0672-bulb-switcher-ii](https://github.com/malavya1411/DSA-Submissions/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/malavya1411/DSA-Submissions/tree/master/1254-number-of-closed-islands) |
@@ -697,6 +703,7 @@ A collection of LeetCode questions to ace the coding interview! Created using [L
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/malavya1411/DSA-Submissions/tree/master/0208-implement-trie-prefix-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/malavya1411/DSA-Submissions/tree/master/0449-serialize-and-deserialize-bst) |
 | [1352-product-of-the-last-k-numbers](https://github.com/malavya1411/DSA-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/malavya1411/DSA-Submissions/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
